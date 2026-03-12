@@ -1,0 +1,20 @@
+# 基础依赖
+tensorflow>=2.0.0
+numpy>=1.19.0
+pandas>=1.1.0
+scikit-learn>=0.24.0
+networkx>=2.5
+
+# 图数据库依赖（可选）
+neo4j-driver>=4.3.0
+hugegraph-python>=0.9.0
+
+# 向量数据库依赖（可选）
+pymilvus>=2.0.0
+faiss-cpu>=1.7.0
+
+# 测试依赖
+pytest>=6.0.0
+
+# 其他依赖
+matplotlib>=3.3.0  # 用于图可视化
